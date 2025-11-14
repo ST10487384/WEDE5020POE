@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - CycleSupport Network</title>
+    <meta name="description" content="View photos from our community events, donation drives, and see the impact of our work at CycleSupport Network.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="assets/logo.png" alt="CycleSupport Network Logo" class="logo">
+        <h1>Gallery</h1>
+    </header>
+
+    <nav>
+        <button onclick="window.location.href='index.html'">Home</button>
+        <button onclick="window.location.href='about.html'">About</button>
+        <button onclick="window.location.href='services.html'">Services</button>
+        <button onclick="window.location.href='gallery.html'">Gallery</button>
+        <button onclick="window.location.href='contact.html'">Contact</button>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Our Community in Action</h2>
+            <p>Here are some photos of our amazing volunteers, the generous donors who make our work possible, and the communities we serve. Click any image to view it larger.</p>
+            
+            <div class="gallery-grid">
+                <img src="assets/gallery1.jpeg" alt="Students holding 'dignity packs' from Palesa Pads" class="gallery-image">
+                <img src="assets/gallery2.jpeg" alt="Volunteers and students posing at a 'Give a girl a dignity pack' event" class="gallery-image">
+                <img src="assets/gallery3.jpeg" alt="A display of 'Palesa Pads' donation boxes and cloth pads" class="gallery-image">
+                <img src="assets/gallery4.jpeg" alt="A presentation to a hall full of students about reproductive health" class="gallery-image">
+                
+                <img src="assets/new-gallery1.jpg" alt="Volunteers sorting donation items into boxes" class="gallery-image">
+                <img src="assets/new-gallery2.jpg" alt="A happy student receiving a support package" class="gallery-image">
+            </div>
+
+        </section>
+    </main>
+
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <button id="backToTopBtn" title="Go to top">Top</button>
+
+    <footer>
+        <p>Made by Tshedi 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

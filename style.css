@@ -1,0 +1,371 @@
+/* --- Base & Body Styles --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; 
+    color: #333; 
+    background-color: #f4f4f4; /* light grey page background */
+}
+
+/* --- Header and Colors (Dark Teal) --- */
+header {
+    background-color: #008080; /* Dark Teal */
+    color: white;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+header .logo {
+    max-width: 180px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    font-size: 1.2em; /* Reduced from 40px */
+}
+
+h1, h2 {
+    color: #008080; 
+    text-align: center;
+    margin-top: 0;
+    padding-top: 10px;
+}
+
+/* --- Navigation (Metallic Grey) --- */
+nav {
+    background-color: #A9A9A9; /* Metallic Grey */
+    text-align: center;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav button {
+    background-color: #008080; 
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+nav button:hover {
+    background-color: #004d4d; /* Darker hover */
+}
+
+/* --- Main Content Layout --- */
+main {
+    max-width: 960px; /* Desktop width */
+    margin: 20px auto; /* Center it */
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+}
+
+section {
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+/* --- Images --- */
+main img {
+    max-width: 100%; /* Make images responsive */
+    height: auto;
+    display: block; 
+    margin: 15px auto;
+    border-radius: 8px;
+}
+
+img.hero-image {
+    max-width: 720px;
+}
+
+img.founder-image {
+    max-width: 300px;
+    float: right;
+    margin-left: 20px;
+}
+
+/* --- NEW: Impact Section (index.html) --- */
+.impact-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+.impact-image {
+    flex: 1;
+    min-width: 280px;
+    max-width: 400px;
+}
+.impact-text {
+    flex: 1.5;
+    min-width: 300px;
+}
+
+/* --- NEW: Green WhatsApp Button --- */
+.whatsapp-button {
+    background-color: #25D366; /* WhatsApp Green */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px 0;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: background-color 0.3s, transform 0.2s;
+    display: inline-block;
+    text-align: center;
+}
+.whatsapp-button:hover {
+    background-color: #1DAE50;
+    transform: scale(1.03);
+}
+
+/* --- NEW: Services Accordion --- */
+.accordion {
+    background-color: #008080;
+    color: white;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 18px;
+    transition: background-color 0.4s;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+.accordion:hover, .accordion.active {
+    background-color: #004d4d;
+}
+.panel {
+    padding: 0 18px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    border: 1px solid #ddd;
+    border-top: 0;
+}
+.accordion:after {
+    content: '+';
+    font-size: 20px;
+    color: #fff;
+    float: right;
+    margin-left: 5px;
+}
+.accordion.active:after {
+    content: "−";
+}
+
+/* --- NEW: Gallery Lightbox --- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+.gallery-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.gallery-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1001; 
+    padding-top: 60px; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgba(0,0,0,0.9);
+}
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+}
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.close-modal:hover,
+.close-modal:focus {
+    color: #bbb;
+}
+
+/* --- NEW: Contact Form --- */
+.contact-form {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.contact-form input[type="text"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Important */
+}
+.form-button {
+    background-color: #008080;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.form-button:hover {
+    background-color: #004d4d;
+}
+.form-error {
+    color: #D8000C; /* Red */
+    font-weight: bold;
+}
+.bank-details {
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    line-height: 1.6;
+}
+
+/* --- UPDATED: IFRAME STYLES --- */
+iframe {
+    display: block; /* <-- This makes it a block element */
+    margin: 15px auto; /* <-- 'auto' handles the horizontal centering */
+    width: 100%; 
+    max-width: 600px;
+    height: 450px;
+    border-radius: 8px;
+    border: 0; /* <-- Moved style from HTML to CSS */
+}
+
+/* --- NEW: Back to Top Button --- */
+#backToTopBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+    z-index: 99;
+    border: none;
+    outline: none;
+    background-color: #008080;
+    color: white;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    opacity: 0.8;
+}
+#backToTopBtn:hover {
+    background-color: #004d4d;
+    opacity: 1;
+}
+
+
+/* --- Footer --- */
+footer {
+    background-color: #A9A9A9; 
+    color: #333;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+/* --- Tablet (up to 768px) --- */
+@media (max-width: 768px) {
+    main {
+        max-width: 90%; 
+    }
+    
+    /* Nav buttons stack */
+    nav button {
+        display: block;
+        width: 80%;
+        margin: 5px auto;
+    }
+
+    img.founder-image {
+        float: none;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+
+/* --- Mobile (up to 480px) --- */
+@media (max-width: 480px) {
+    main {
+        max-width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        box-shadow: none; /* simple mobile look */
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    /* Nav buttons take almost full width */
+    nav button {
+        width: 95%;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr; /* Stack gallery images */
+    }
+    .gallery-image {
+        height: auto;
+    }
+}
+
+/* --- ADDED THIS FIX --- */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}

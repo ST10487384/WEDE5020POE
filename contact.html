@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Donate - CycleSupport Network</title>
+    <meta name="description" content="Contact us via WhatsApp, find our operating hours, or get details on how to donate money or sanitary pads to CycleSupport Network.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="assets/logo.png" alt="CycleSupport Network Logo" class="logo">
+        <h1>Contact Us & Donate</h1>
+    </header>
+
+    <nav>
+        <button onclick="window.location.href='index.html'">Home</button>
+        <button onclick="window.location.href='about.html'">About</button>
+        <button onclick="window.location.href='services.html'">Services</button>
+        <button onclick="window.location.href='gallery.html'">Gallery</button>
+        <button onclick="window.location.href='contact.html'">Contact</button>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Get in Touch</h2>
+            <p>The fastest way to reach us is via WhatsApp. Click the button below or fill out the form to start a chat.</p>
+            <button class="whatsapp-button" onclick="window.location.href='https://wa.me/27728466166'">Chat on WhatsApp</button>
+        </section>
+
+        <section class="contact-form-section">
+            <h2>Send a Quick Message</h2>
+            <form id="contactForm" class="contact-form">
+                <label for="contactName">Your Name:</label>
+                <input type="text" id="contactName" name="contactName" placeholder="Enter your name...">
+                
+                <label for="contactMessage">Your Message:</label>
+                <textarea id="contactMessage" name="contactMessage" rows="4" placeholder="Enter your message..."></textarea>
+                
+                <button type="submit" class="form-button">Send via WhatsApp</button>
+            </form>
+            <p id="formError" class="form-error"></p>
+        </section>
+        
+        <section class="hours">
+            <h2>Operating Hours</h2>
+            <p>We are available to respond to queries and receive donations during the following times:</p>
+            <ul>
+                <li>Monday - Friday: 9:00 - 17:00</li>
+                <li>Saturday: 9:00 - 13:00</li>
+                <li>Sunday: Closed</li>
+            </ul>
+        </section>
+
+        <section class="donate-section">
+            <h2>Donate</h2>
+            <p>Your support helps us keep students in school. You can donate to the following bank account:</p>
+            <div class="bank-details">
+                Bank: Standard Bank<br>
+                Account Holder: Tshedimosetso Wowana<br>
+                Account Number: 10 20 218 972 2
+            </div>
+            
+            <p>You can also drop off sealed sanitary pads at the following address:</p>
+            <address>
+                Rosebank College Pretoria Campus<br>
+                239 Pretorious St,<br>
+                Pretoria Central, Pretoria, 0002
+            </address>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3593.22013146059!2d28.19200881502104!3d-25.76319808363654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9562112f695f51%3A0x8f22146f3d1b72e5!2sRosebank%20College%20Pretoria%20Campus!5e0!3m2!1sen!2sza!4v1678888888888" 
+                width="600" 
+                height="450" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                alt="Google Map showing Rosebank College Pretoria Campus location">
+            </iframe>
+        </section>
+    </main>
+
+    <button id="backToTopBtn" title="Go to top">Top</button>
+
+    <footer>
+        <p>Made by Tshedi 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
