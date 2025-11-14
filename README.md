@@ -19,9 +19,11 @@ This website is deployed live and can be viewed via GitHub Pages at the followin
 
 The website is fully responsive and has been tested on three different screen sizes.
 
-1.  **Desktop View**: Screenshot of the home page on a large screen.
-    * *Path:* `assets/screenshots/desktop-view.png`
-2.  **Tablet View**: Screenshot showing the navigation buttons stacking vertically.
-    * *Path:* `assets/screenshots/tablet-view.png`
-3.  **Mobile View**: Screenshot of the site on a small phone screen.
-    * *Path:* `assets/screenshots/mobile-view.png`
+### 1. Desktop View
+![Desktop Screenshot](assets/screenshots/desktop-view.png)
+
+### 2. Tablet View
+![Tablet Screenshot](assets/screenshots/tablet-view.png)
+
+### 3. Mobile View
+![Mobile Screenshot](assets/screenshots/mobile-view.png)
